@@ -1,5 +1,3 @@
-### Introduction
-
 ESIS is our latest solution for greenhouse automatics, precision farming, smart irrigation and environment monitoring.
 
 &nbsp;
