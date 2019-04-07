@@ -1,57 +1,35 @@
 ### Introduction
 
-GAS is a solution for greenhouse automatics, precision farming, environment monitoring and other relevant applications.
+ESIS is our latest solution for greenhouse automatics, precision farming, smart irrigation and environment monitoring.
 
 &nbsp;
 
 ### Features
 
-1. Easy to use, designed for non-IT users
+1. Easy to use, designed for non-IT users.
 
-2. solar powered, support USB
+2. wireless, no hassle of network cabling.
 
-3. wireless, no hassle of network cabling
+3. scalable.
 
-4. scalable
+5. easy to install.
 
-5. easy to install
+6. affordable.
 
-6. affordable
-
-7. modularized, install on demand
+7. open source, Users may customize the system based on their own requirements.
 
 &nbsp;
 
 ### Functions
 
-GAS has four parts:
+1. Remote switch control for irrigation, increasing/decreasing humidity, turning on/off AC and others.
 
-1. Control
+2. Collecting environmental data such as temperature, humidity, moisture, EC, liquid level and CO2
 
-   GAS control is based on Zigbee techonlogy which has been widely using in industry, agriculture and science. Users can use GAS control to switch on/off AC, irrigation and etc. Users can take advantage from GAS scheduling for repeatable tasks. GAS control is easy to install and no need to change the existing networks.
+3. Scheduling
 
-2. Sensor
+4. Conditional Trigger, Users can setup conditions to trigger switches action and notices.
 
-   GAS sensors are easy to install and zero configuration. GAS supports following sensors  
+5. Realtime/History data
 
-    1. air temperature/humidity
-    2. EC
-    3. soil moisture
-    4. soil temperature
-    5. illumiation 
-    6. smoke
-    7. liquid level
-
-3. Power
-
-   GAS is solar powered.
-
-4. Management
-
-   GAS management system doesn't require internet. Users can access full functions via WIFI on site. GAS also supports internet access by using our cloud proxy server. No matter where users are, GAS is reachable.
-
-&nbsp;
-
-### Customization 
-
-   GAS is service oriented, fully supports Http API access and easy to integrate. Some users might have their own ideas how the system works. Don't panic, customization is always available.
+6. Realtime Alarming
