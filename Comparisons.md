@@ -7,4 +7,4 @@
 |Easy to install:|Yes, designed for non-professional users|No, requires professionals|
 |Reliability:|High|Low|
 |Cloud Mode:|Support public/private Cloud|Usually support public cloud only|
-|Implementation Cose:|Low|High|
+|Implementation Cost:|Low|High|
