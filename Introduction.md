@@ -1,4 +1,4 @@
-ESIS is our latest solution for greenhouse automatics, precision farming, smart irrigation and environment monitoring.
+ESIS is our latest solution for greenhouse automatics, precision farming, smart irrigation, environment monitoring, smart lighting and etc.
 
 &nbsp;
 
