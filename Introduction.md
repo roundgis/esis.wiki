@@ -4,15 +4,17 @@ ESIS is our latest solution for greenhouse automatics, precision farming, smart 
 
 ### Features
 
-1. Easy to use, designed for non-IT users.
+1. easy to use, designed for non-IT users.
 
 2. wireless, no hassle of network cabling.
 
-3. scalable.
+3. easy to setup.
 
-5. easy to install.
+4. affordable.
 
-6. affordable.
+5. easy API access, Users can build their own systems in a minute
+
+6. multiple platform support specially Raspberry Pi 
 
 7. open source, Users may customize the system based on their own requirements.
 
