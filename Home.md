@@ -1,6 +1,6 @@
 Welcome to the ESIS wiki!
 
-GAS is a zigbee based remote control and data collection solution.
+ESIS is a zigbee based remote control and data collection solution.
 
 &nbsp;
 
